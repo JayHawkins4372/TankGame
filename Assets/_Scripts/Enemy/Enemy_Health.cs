@@ -47,8 +47,8 @@ public class Enemy_Health : MonoBehaviour
     private void TrySpawnPickup()
     {
         int chanceNumber;
-        chanceNumber = Random.Range(1, 10);
-        if(chanceNumber == 10)
+        chanceNumber = Random.Range(1, 100);
+        if(chanceNumber <= 35)
         {
             //Get random item from pickuplist and spawn it
             Vector3 spawnPoint = transform.position + (Vector3.up * 1);
