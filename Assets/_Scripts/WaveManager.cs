@@ -116,14 +116,29 @@ public class WaveManager : MonoBehaviour
     {
         if (playerTransform == null) return new Vector3(Random.Range(-10f, 10f), 0f, Random.Range(-10f, 10f));
 
-        float randomAngle = Random.Range(0f, Mathf.PI * 2f);
-        float randomDistance = Random.Range(minimumSpawnDistance, maximumSpawnDistance);
+        Vector3 spawnPos = Vector3.zero;
 
-        float spawnX = playerTransform.position.x + Mathf.Cos(randomAngle) * randomDistance;
-        float spawnZ = playerTransform.position.z + Mathf.Sin(randomAngle) * randomDistance;
-        float spawnY = playerTransform.position.y;
+        // Try up to 15 random spots inside radius
+        for (int i = 0; i < 15; i++)
+        {
+            float randomAngle = Random.Range(0f, Mathf.PI * 2f);
+            float randomDistance = Random.Range(minimumSpawnDistance, maximumSpawnDistance);
 
-        return new Vector3(spawnX, spawnY, spawnZ);
+            float spawnX = playerTransform.position.x + Mathf.Cos(randomAngle) * randomDistance;
+            float spawnZ = playerTransform.position.z + Mathf.Sin(randomAngle) * randomDistance;
+            float spawnY = playerTransform.position.y;
+
+            spawnPos = new Vector3(spawnX, spawnY, spawnZ);
+
+            // Check a sphere slightly above the ground (3f up, 2.5f radius) so it ignores the floor
+            if (!Physics.CheckSphere(spawnPos + Vector3.up * 3f, 2.5f, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore))
+            {
+                // Spot is clear
+                return spawnPos; 
+            }
+        }
+        // Fallback if all 15 attempts were blocked
+        return spawnPos;
     }
 
     private void OnWaveCleared()

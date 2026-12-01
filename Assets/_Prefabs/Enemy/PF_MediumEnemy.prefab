@@ -202,7 +202,7 @@ PrefabInstance:
       objectReference: {fileID: 1465107501881573823}
     - target: {fileID: 8629346814010676661, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: shellSpeed
-      value: 18
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 8629346814010676661, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: shootRange

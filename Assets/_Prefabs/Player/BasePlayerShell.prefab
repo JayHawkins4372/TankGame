@@ -132,7 +132,7 @@ MonoBehaviour:
   explosionPF: {fileID: 8113625155265737043, guid: 81a2280f58afd2b4c9107070546d80a6, type: 3}
   damagePopupPrefab: {fileID: 7411815856781764614, guid: b5b9d20aeaec2cc40a7743605478ccc7, type: 3}
   Bulletspeed: 10
-  lifetime: 20
+  lifetime: 3
   damage: 10
 --- !u!54 &-5426725793126919740
 Rigidbody:

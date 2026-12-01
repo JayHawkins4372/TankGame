@@ -9,7 +9,7 @@ public class Shell : MonoBehaviour
     [SerializeField] GameObject damagePopupPrefab; // for Ui
 
     public float Bulletspeed = 10f;
-    public float lifetime = 20f;
+    public float lifetime = 10f;
     public float damage = 10f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
