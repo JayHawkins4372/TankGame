@@ -58,13 +58,13 @@ GameObject:
   m_Component:
   - component: {fileID: 7797373193202272798}
   - component: {fileID: 2028155926046942705}
-  - component: {fileID: 1010854975783485580}
   - component: {fileID: 1204893770723267915}
   - component: {fileID: 1729410035311164527}
   - component: {fileID: 1502853215329853192}
   - component: {fileID: -4659488189544710621}
   - component: {fileID: 2846863039589866354}
   - component: {fileID: -2711622308957455165}
+  - component: {fileID: 137275459892726432}
   m_Layer: 6
   m_Name: PF_Player
   m_TagString: Player
@@ -138,27 +138,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &1010854975783485580
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6117018059500182789}
-  m_Material: {fileID: 13400000, guid: 7a3156268c68abb46b52497061de97db, type: 2}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 2.51, y: 1.56, z: 4.81}
-  m_Center: {x: 0, y: 0.75, z: 0}
 --- !u!114 &1204893770723267915
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -295,6 +274,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee894322bd319464c866a490750d0364, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BoundaryTracking
+  timer: 10
+  timerText: {fileID: 0}
+--- !u!136 &137275459892726432
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6117018059500182789}
+  m_Material: {fileID: 13400000, guid: 7a3156268c68abb46b52497061de97db, type: 2}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 1
+  m_Height: 5
+  m_Direction: 2
+  m_Center: {x: 0, y: 1, z: 0}
 --- !u!1001 &1837231066498152450
 PrefabInstance:
   m_ObjectHideFlags: 0
