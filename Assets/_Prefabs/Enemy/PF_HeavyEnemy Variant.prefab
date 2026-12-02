@@ -34,15 +34,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1807947584530225911, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -14.24189
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1807947584530225911, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.0000030268116
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1807947584530225911, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 7.8725233
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1807947584530225911, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_LocalRotation.w
@@ -112,13 +112,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: PF_HeavyEnemy Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 7003021321597208060, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+      propertyPath: m_Radius
+      value: 2.45
+      objectReference: {fileID: 0}
     - target: {fileID: 7385887146602903115, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_Size.x
-      value: 3.98
+      value: 2.9
       objectReference: {fileID: 0}
     - target: {fileID: 7385887146602903115, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_Size.y
-      value: 2.64
+      value: 2.54
+      objectReference: {fileID: 0}
+    - target: {fileID: 7385887146602903115, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+      propertyPath: m_Size.z
+      value: 4.52
       objectReference: {fileID: 0}
     - target: {fileID: 7385887146602903115, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_Center.y
