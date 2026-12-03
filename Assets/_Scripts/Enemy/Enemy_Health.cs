@@ -1,6 +1,8 @@
 //Author: Wade lawler
 //Last Modified: 10/13/26
+using System.Collections;
 using System.Runtime.CompilerServices;
+using Unity.VisualScripting;
 using UnityEditor;
 using UnityEngine;
 
@@ -11,6 +13,16 @@ public class Enemy_Health : MonoBehaviour
     public GameObject[] pickupArray;
     Vector3 spawnPoint;
 
+    //variables to manage damage flash
+    public Object bodyObj;
+    public Object leftTrackObj;
+    public Object rightTrackObj;
+    public Object turretObj;
+    public Material bodyMat;
+    public Material tracksMat;
+    public Material turretMat;
+    public Material damageMat;
+    public float flashDuration;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -27,6 +39,7 @@ public class Enemy_Health : MonoBehaviour
     public void takeDamage(float damageAmount)
     {
         currentHealth -= damageAmount;
+        StartCoroutine(DoFlash());
 
         if (currentHealth <= 0)
         {
@@ -58,5 +71,21 @@ public class Enemy_Health : MonoBehaviour
         {
             return;
         }
+    }
+
+    //Damage Flash
+    IEnumerator DoFlash()
+    {
+        bodyObj.GetComponent<MeshRenderer>().material = damageMat;
+        leftTrackObj.GetComponent<MeshRenderer>().material = damageMat;
+        rightTrackObj.GetComponent<MeshRenderer>().material = damageMat;
+        turretObj.GetComponent<MeshRenderer>().material = damageMat;
+
+        yield return new WaitForSeconds(flashDuration);
+
+        bodyObj.GetComponent<MeshRenderer>().material = bodyMat;
+        leftTrackObj.GetComponent<MeshRenderer>().material = tracksMat;
+        rightTrackObj.GetComponent<MeshRenderer>().material = tracksMat;
+        turretObj.GetComponent<MeshRenderer>().material = turretMat;
     }
 }

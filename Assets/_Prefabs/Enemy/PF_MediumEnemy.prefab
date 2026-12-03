@@ -20,6 +20,38 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: -3123390215366779845, guid: 2ae407bbca36cef4097331aa769b2554, type: 3}
+    - target: {fileID: 1033670718797059661, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+      propertyPath: bodyMat
+      value: 
+      objectReference: {fileID: 2100000, guid: 761b7354f3d44b34aa1e2bd379943590, type: 2}
+    - target: {fileID: 1033670718797059661, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+      propertyPath: bodyObj
+      value: 
+      objectReference: {fileID: 2450151184530443497}
+    - target: {fileID: 1033670718797059661, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+      propertyPath: damageMat
+      value: 
+      objectReference: {fileID: 2100000, guid: 2ee7a0e4f096b5648a88fae99075bc7f, type: 2}
+    - target: {fileID: 1033670718797059661, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+      propertyPath: tracksMat
+      value: 
+      objectReference: {fileID: 2100000, guid: 31af07c819a7d974b9f23c13a4603b0a, type: 2}
+    - target: {fileID: 1033670718797059661, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+      propertyPath: turretMat
+      value: 
+      objectReference: {fileID: 2100000, guid: 1bc6f6089d3ac254ca4171c273a9048b, type: 2}
+    - target: {fileID: 1033670718797059661, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+      propertyPath: turretObj
+      value: 
+      objectReference: {fileID: 2242453063809440517}
+    - target: {fileID: 1033670718797059661, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+      propertyPath: leftTrackObj
+      value: 
+      objectReference: {fileID: 2296964812335704334}
+    - target: {fileID: 1033670718797059661, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+      propertyPath: rightTrackObj
+      value: 
+      objectReference: {fileID: 4016119110144811347}
     - target: {fileID: 1099245790373312338, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -58,15 +90,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1807947584530225911, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 7.51445
       objectReference: {fileID: 0}
     - target: {fileID: 1807947584530225911, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.12172839
       objectReference: {fileID: 0}
     - target: {fileID: 1807947584530225911, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 43.199814
       objectReference: {fileID: 0}
     - target: {fileID: 1807947584530225911, guid: c693b1c2806aa11468656f05552461dd, type: 3}
       propertyPath: m_LocalRotation.w
@@ -230,8 +262,28 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3629666637850009790, guid: c693b1c2806aa11468656f05552461dd, type: 3}
   m_PrefabInstance: {fileID: 2741057272918286593}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2242453063809440517 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4113187508464040452, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+  m_PrefabInstance: {fileID: 2741057272918286593}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2296964812335704334 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4173223057413687311, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+  m_PrefabInstance: {fileID: 2741057272918286593}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2450151184530443497 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 291219486336036328, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+  m_PrefabInstance: {fileID: 2741057272918286593}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2975611796322309715 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1099245790373312338, guid: c693b1c2806aa11468656f05552461dd, type: 3}
+  m_PrefabInstance: {fileID: 2741057272918286593}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &4016119110144811347 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1276258243317678162, guid: c693b1c2806aa11468656f05552461dd, type: 3}
   m_PrefabInstance: {fileID: 2741057272918286593}
   m_PrefabAsset: {fileID: 0}
