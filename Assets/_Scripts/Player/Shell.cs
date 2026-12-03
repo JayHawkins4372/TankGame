@@ -39,6 +39,8 @@ public class Shell : MonoBehaviour
         }
         else if (collision.gameObject.CompareTag("EnemyShell") || collision.transform.root.CompareTag("EnemyShell"))
         {
+            Destroy(collision.gameObject);
+            Destroy(gameObject);
             return;
         }
         else if (collision.gameObject.CompareTag("Terrain") || collision.transform.root.CompareTag("Terrain"))
