@@ -12,6 +12,7 @@ TagManager:
   - Terrain
   - Bounds
   - Bounds2
+  - Pickup
   layers:
   - Default
   - TransparentFX

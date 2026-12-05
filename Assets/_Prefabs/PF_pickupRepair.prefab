@@ -50,16 +50,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6605156212559851342, guid: fd44c2a1b9725154980a4bbb81eaf416, type: 3}
       propertyPath: m_Name
-      value: PF_pickupRepair Variant
+      value: PF_pickupRepair
+      objectReference: {fileID: 0}
+    - target: {fileID: 6605156212559851342, guid: fd44c2a1b9725154980a4bbb81eaf416, type: 3}
+      propertyPath: m_TagString
+      value: Pickup
       objectReference: {fileID: 0}
     - target: {fileID: 6933296993922445780, guid: fd44c2a1b9725154980a4bbb81eaf416, type: 3}
       propertyPath: _data._json
-      value: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"Player","value":{"$content":0,"$type":"UnityEngine.Object"},"typeHandle":{"Identification":"UnityEngine.GameObject,
+      value: '{"declarations":{"Kind":"Object","collection":{"$content":[{"name":"Player","value":null,"typeHandle":{"Identification":"UnityEngine.GameObject,
         UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","$version":"A"},"$version":"A"}],"$version":"A"},"$version":"A"}}'
       objectReference: {fileID: 0}
     - target: {fileID: 6933296993922445780, guid: fd44c2a1b9725154980a4bbb81eaf416, type: 3}
       propertyPath: _data._objectReferences.Array.size
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
