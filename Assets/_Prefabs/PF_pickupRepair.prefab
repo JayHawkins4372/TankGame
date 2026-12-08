@@ -48,6 +48,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 799943902277616569, guid: fd44c2a1b9725154980a4bbb81eaf416, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f9bab50f71a86f34f9e6f14d64f839d2, type: 2}
+    - target: {fileID: 2745718497825836232, guid: fd44c2a1b9725154980a4bbb81eaf416, type: 3}
+      propertyPath: m_Size.x
+      value: 1.16
+      objectReference: {fileID: 0}
+    - target: {fileID: 2745718497825836232, guid: fd44c2a1b9725154980a4bbb81eaf416, type: 3}
+      propertyPath: m_Size.z
+      value: 1.52
+      objectReference: {fileID: 0}
     - target: {fileID: 6605156212559851342, guid: fd44c2a1b9725154980a4bbb81eaf416, type: 3}
       propertyPath: m_Name
       value: PF_pickupRepair
@@ -65,6 +77,10 @@ PrefabInstance:
       propertyPath: _data._objectReferences.Array.size
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8105972767238291542, guid: fd44c2a1b9725154980a4bbb81eaf416, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 35477797348694570, guid: 550ba2d2cd5420644a761bd19cd960a8, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
