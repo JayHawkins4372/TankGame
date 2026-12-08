@@ -49,9 +49,17 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -7577739868436781572, guid: 8c3f791928a3dee4ab182f2d3b9ccb13, type: 3}
+      propertyPath: m_ScaleInLightmap
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7577739868436781572, guid: 8c3f791928a3dee4ab182f2d3b9ccb13, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 042acd58e4699724c8efb49f28e7eb62, type: 2}
+    - target: {fileID: -3988218568073741993, guid: 8c3f791928a3dee4ab182f2d3b9ccb13, type: 3}
+      propertyPath: m_ScaleInLightmap
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: -3988218568073741993, guid: 8c3f791928a3dee4ab182f2d3b9ccb13, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -86,8 +94,8 @@ LODGroup:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7666750123448599997}
   serializedVersion: 3
-  m_LocalReferencePoint: {x: 0, y: 0, z: 0}
-  m_Size: 11
+  m_LocalReferencePoint: {x: -0.16863632, y: 3.0763364, z: 0.11119604}
+  m_Size: 8.704294
   m_FadeMode: 0
   m_AnimateCrossFading: 0
   m_LastLODIsBillboard: 0
