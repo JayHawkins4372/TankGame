@@ -6,6 +6,7 @@ using UnityEngine;
 public class Shell : MonoBehaviour
 {
     [SerializeField] GameObject explosionPF;  //Drop PF_Explosion on here from VFX
+    [SerializeField] GameObject shellExplosion; // VFX for shell exploding
     [SerializeField] GameObject damagePopupPrefab; // for Ui
 
     public float Bulletspeed = 10f;
@@ -71,10 +72,11 @@ public class Shell : MonoBehaviour
                 }
             }
 
-            //After dropping the Explosion Prefab inside serealized field, the explotion will play right where the enemy position was.
+            
             if (explosionPF != null)
                 Instantiate(explosionPF, collision.transform.root.position, Quaternion.identity);
-
+           if (shellExplosion != null)
+                Instantiate(shellExplosion, collision.transform.root.position, Quaternion.identity);
             Destroy(gameObject);
             return;
         }

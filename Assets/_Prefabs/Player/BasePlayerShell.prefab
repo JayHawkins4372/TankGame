@@ -130,6 +130,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   explosionPF: {fileID: 8113625155265737043, guid: 81a2280f58afd2b4c9107070546d80a6, type: 3}
+  shellExplosion: {fileID: 1353483063539769751, guid: 06d6d5e5fa963134ab410051ced598be, type: 3}
   damagePopupPrefab: {fileID: 7411815856781764614, guid: b5b9d20aeaec2cc40a7743605478ccc7, type: 3}
   Bulletspeed: 10
   lifetime: 3
